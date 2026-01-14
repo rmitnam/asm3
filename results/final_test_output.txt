@@ -1,0 +1,57 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.9.6)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+================================================================================
+FINAL COMPREHENSIVE TEST: ALL LEVELS
+================================================================================
+
+Level 0: Level 0: Basic Pathfinding
+--------------------------------------------------------------------------------
+  Testing Q-Learning... Success: 100%, Reward: 3.00
+  Testing SARSA....... Success: 100%, Reward: 3.00
+
+Level 1: Level 1: Fire Hazards
+--------------------------------------------------------------------------------
+  Testing Q-Learning... Success: 100%, Reward: 3.00
+  Testing SARSA....... Success: 0%, Reward: 0.00
+
+Level 2: Level 2: Key and Chest
+--------------------------------------------------------------------------------
+  Testing Q-Learning... Success: 100%, Reward: 1.00
+  Testing SARSA....... Success: 100%, Reward: 1.00
+
+Level 3: Level 3: Complex Navigation
+--------------------------------------------------------------------------------
+  Testing Q-Learning... Success: 100%, Reward: 1.00
+  Testing SARSA....... Success: 100%, Reward: 1.00
+
+Level 4: Level 4: Monster Avoidance
+--------------------------------------------------------------------------------
+  Testing Q-Learning... Success: 10%, Reward: -7.80
+  Testing SARSA....... Success: 0%, Reward: -8.90
+
+================================================================================
+SUMMARY
+================================================================================
+
+Level 0: Level 0: Basic Pathfinding
+  Q-Learning: ✓ 100% success
+  SARSA:      ✓ 100% success
+
+Level 1: Level 1: Fire Hazards
+  Q-Learning: ✓ 100% success
+  SARSA:      ✗ 0% success
+
+Level 2: Level 2: Key and Chest
+  Q-Learning: ✓ 100% success
+  SARSA:      ✓ 100% success
+
+Level 3: Level 3: Complex Navigation
+  Q-Learning: ✓ 100% success
+  SARSA:      ✓ 100% success
+
+Level 4: Level 4: Monster Avoidance
+  Q-Learning: ⚠ 10% success
+  SARSA:      ✗ 0% success
+
+
+Test complete! Results saved.
